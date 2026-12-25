@@ -1,0 +1,13 @@
+# Sensitive configuration
+config.php
+.env
+.env.*
+*.bak
+
+# Logs
+/logs/*
+!/logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.swp
