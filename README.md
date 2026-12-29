@@ -196,7 +196,7 @@ This integration demonstrates how a SOC monitoring system can notify analysts ab
 
 **Discord Failed Login Alert**
 
-![Discord Failed Login Alert](JewelCart-ELK-SOC-Lab/04-discord-alert/04-Discord-Failed-Login-Alerts.jpg)
+![Discord Failed Login Alert](JewelCart-ELK-SOC-Lab/04-discord-alert/Discord-Failed-Login-Alerts.png)
 
 
 ## Repository Structure
