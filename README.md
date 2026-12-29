@@ -138,7 +138,69 @@ When a failed login event matches the configured rule, a security notification i
 
 Discord Webhook integration is configured to receive security notifications from the monitoring environment.
 
-This helps demonstrate how a SOC monitoring system can notify analysts about detected security events.
+This integration demonstrates how a SOC monitoring system can notify analysts about detected security events.
+
+## Screenshots
+
+### 1. JewelCart Web Application
+
+**Homepage**
+
+![JewelCart Homepage](JewelCart-ELK-SOC-Lab/01-website/jewelcart-homepage.png)
+
+**Product Listing**
+
+![Product Listing](JewelCart-ELK-SOC-Lab/01-website/product-listing.png)
+
+**Login Page**
+
+![Login Page](JewelCart-ELK-SOC-Lab/01-website/login-page.png)
+
+**Registration Page**
+
+![Registration Page](JewelCart-ELK-SOC-Lab/01-website/register-page.png)
+
+**Shopping Cart**
+
+![Shopping Cart](JewelCart-ELK-SOC-Lab/01-website/shopping-cart.png)
+
+### 2. ELK Stack Monitoring
+
+**Kibana Discover Search**
+
+![Kibana Discover Search](JewelCart-ELK-SOC-Lab/02-elk-monitoring/kibana-discover-search.png)
+
+**Kibana Event Logs**
+
+![Kibana Event Logs](JewelCart-ELK-SOC-Lab/02-elk-monitoring/kibana-event-logs.png)
+
+### 3. Failed Login Detection
+
+**Failed Login Events**
+
+![Failed Login Count](JewelCart-ELK-SOC-Lab/03-failed-login-detection/failed-login-count.png)
+
+**Failed Login Rule Configuration**
+
+![Failed Login Rule Configuration](JewelCart-ELK-SOC-Lab/03-failed-login-detection/failed-login-rule-config.png)
+
+**Failed Login Alerts List**
+
+![Failed Login Alerts](JewelCart-ELK-SOC-Lab/03-failed-login-detection/failed-login-alerts-list.png)
+
+**Failed Login Rule Details**
+
+![Failed Login Rule Details](JewelCart-ELK-SOC-Lab/03-failed-login-detection/failed-login-rule-details.png)
+
+### 4. Discord Alert Notifications
+
+**Discord Failed Login Alert**
+
+![Discord Failed Login Alert](JewelCart-ELK-SOC-Lab/04-discord-alert/04-Discord-Failed-Login-Alerts.png)
+
+**Discord Alert History**
+
+![Discord Alert History](JewelCart-ELK-SOC-Lab/04-discord-alert/05-Discord-Alert-History.png)
 
 ## Repository Structure
 
@@ -146,23 +208,32 @@ This helps demonstrate how a SOC monitoring system can notify analysts about det
 JewelCart-ELK-SOC-Lab/
 │
 ├── admin/
-│   ├── index.php
-│   ├── logs.php
-│   ├── orders.php
-│   └── products.php
-│
 ├── assets/
-│   └── style.css
-│
 ├── database/
-│   └── schema.sql
-│
 ├── logs/
-│   └── .gitkeep
-│
 ├── partials/
-│   ├── footer.php
-│   └── header.php
+│
+├── JewelCart-ELK-SOC-Lab/
+│   ├── 01-website/
+│   │   ├── jewelcart-homepage.png
+│   │   ├── login-page.png
+│   │   ├── product-listing.png
+│   │   ├── register-page.png
+│   │   └── shopping-cart.png
+│   │
+│   ├── 02-elk-monitoring/
+│   │   ├── kibana-discover-search.png
+│   │   └── kibana-event-logs.png
+│   │
+│   ├── 03-failed-login-detection/
+│   │   ├── failed-login-count.png
+│   │   ├── failed-login-rule-config.png
+│   │   ├── failed-login-alerts-list.png
+│   │   └── failed-login-rule-details.png
+│   │
+│   └── 04-discord-alert/
+│       ├── 04-Discord-Failed-Login-Alerts.png
+│       └── 05-Discord-Alert-History.png
 │
 ├── .gitignore
 ├── .htaccess
